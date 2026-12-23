@@ -1,0 +1,11 @@
+# The build itself lives in Launchpad's shared workflow. The cluster only runs images signed by it,
+# so steps added here can test more, but can't publish an image.
+name: build
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: {}
+jobs:
+  service:
+    uses: siddant-launchpad/launchpad/.github/workflows/service.yml@main
+    permissions: { contents: read, packages: write, id-token: write }

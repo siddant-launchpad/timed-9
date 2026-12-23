@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+**/__pycache__
+.pytest_cache
+.ruff_cache
+tests
+*.md
+.env*
+requirements-dev.txt
+ruff.toml
+pytest.ini
+Dockerfile
